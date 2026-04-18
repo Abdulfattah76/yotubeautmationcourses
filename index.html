@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Automation Mastery 2026 - Complete Course Bundle</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #FF0000;
+            --primary-dark: #CC0000;
+            --secondary: #1a1a1a;
+            --accent: #FFD700;
+            --accent-light: #FFF5CC;
+            --text-dark: #0a0a0a;
+            --text-light: #ffffff;
+            --bg-light: #f8f9fa;
+            --bg-dark: #0f0f0f;
+            --border: #e0e0e0;
+            --success: #10b981;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+        }
+
+        /* ============ HEADER ============ */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(135deg, var(--secondary) 0%, #1a1a2e 100%);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            z-index: 1000;
+            box-shadow: 0 8px 32px rgba(255, 0, 0, 0.15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            animation: slideDown 0.6s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--primary), #ff6666);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-light);
+            border: 2px solid transparent;
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+            box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+        }
+
+        /* ============ MAIN CONTENT ============ */
+        main {
+            margin-top: 80px;
+        }
+
+        .section {
+            display: none;
+            animation: fadeIn 0.6s ease;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============ HERO SECTION ============ */
+        .hero {
+            background: linear-gradient(135deg, var(--secondary) 0%, #2a2a3e 100%);
+            color: var(--text-light);
+            padding: 80px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 0, 0, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(20px);
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+            animation: slideUp 0.8s ease 0.2s both;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), #ff6666);
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin: 1rem 0;
+            text-shadow: 0 4px 20px rgba(255, 0, 0, 0.3);
+        }
+
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin: 1.5rem 0 2rem;
+            color: #d0d0d0;
+        }
+
+        /* ============ CTA BUTTONS ============ */
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2.5rem;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1.05rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), #ff6666);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(255, 0, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* ============ PRICING SECTION ============ */
+        .pricing-section {
+            background: linear-gradient(135deg, var(--bg-light) 0%, white 100%);
+            padding: 60px 40px;
+            margin: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .pricing-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--text-dark);
+        }
+
+        .price-box {
+            display: inline-block;
+            background: white;
+            padding: 2rem 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin: 1rem;
+            min-width: 300px;
+        }
+
+        .original-price {
+            font-size: 1.2rem;
+            color: #999;
+            text-decoration: line-through;
+            margin-bottom: 0.5rem;
+        }
+
+        .sale-price {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin: 1rem 0;
+        }
+
+        .currency {
+            font-size: 1.5rem;
+            vertical-align: super;
+        }
+
+        .discount-badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-top: 1rem;
+        }
+
+        /* ============ FEATURES SECTION ============ */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(255, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+        }
+
+        .feature-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* ============ COURSES TAB ============ */
+        .courses-container {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .courses-container h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--text-dark);
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-left: 5px solid var(--primary);
+        }
+
+        .course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 24px rgba(255, 0, 0, 0.15);
+        }
+
+        .course-card-content {
+            padding: 1.5rem;
+        }
+
+        .course-number {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .course-card h3 {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            line-height: 1.4;
+            margin: 0.5rem 0;
+        }
+
+        .course-card p {
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        /* ============ FAQ SECTION ============ */
+        .faq-section {
+            background: linear-gradient(135deg, var(--bg-light) 0%, white 100%);
+            padding: 60px 40px;
+            max-width: 900px;
+            margin: 40px auto;
+            border-radius: 20px;
+        }
+
+        .faq-section h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: var(--text-dark);
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-dark);
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: var(--bg-light);
+            padding-left: 2rem;
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 1.5rem;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 1.5rem;
+            border-top: 2px solid var(--bg-light);
+        }
+
+        /* ============ FOOTER ============ */
+        footer {
+            background: var(--secondary);
+            color: var(--text-light);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 1rem;
+            }
+
+            .tabs {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .btn {
+                justify-content: center;
+            }
+
+            .courses-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-section {
+                margin: 20px;
+            }
+        }
+
+        .whatsapp-section {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(255, 0, 0, 0.1), rgba(255, 215, 0, 0.1));
+            border-radius: 15px;
+            margin: 2rem 0;
+        }
+
+        .whatsapp-section h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25D366, #20BA5F);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+        }
+
+        .certification {
+            background: linear-gradient(135deg, var(--accent-light), white);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin: 2rem 0;
+            border: 2px solid var(--accent);
+        }
+
+        .certification h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .benefits-list {
+            list-style: none;
+            padding: 1.5rem 0;
+        }
+
+        .benefits-list li {
+            padding: 0.8rem 0;
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .benefits-list li:before {
+            content: '✓ ';
+            color: var(--primary);
+            font-weight: 900;
+            margin-right: 0.7rem;
+            font-size: 1.2rem;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            font-weight: 900;
+        }
+
+        .stat-item p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <span class="logo-icon">▶️</span>
+            YouTube Automation Pro
+        </div>
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('home')">🎯 Home</button>
+            <button class="tab-btn" onclick="showTab('courses')">📚 All Courses</button>
+            <button class="tab-btn" onclick="showTab('offer')">🎁 Special Offer</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ HOME TAB ============ -->
+        <section id="home" class="section active">
+            <!-- HERO SECTION -->
+            <section class="hero">
+                <div class="hero-content">
+                    <div class="badge">⚡ LIMITED TIME OFFER</div>
+                    <h1>Master <span class="highlight">YouTube Automation</span> in 2026</h1>
+                    <p>Learn from 43+ Professional YouTube Automation Courses. Build Faceless Channels, Create Viral Content & Scale to 1000s of Subscribers Automatically</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('pricing')">🚀 Get Started Now</button>
+                        <a href="https://wa.me/923488268597?text=Hi%20I%20want%20to%20buy%20YouTube%20Automation%20Course" class="btn btn-secondary">💬 Ask on WhatsApp</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STATS -->
+            <div class="stats" style="max-width: 1000px; margin: 3rem auto; padding: 0 40px;">
+                <div class="stat-item">
+                    <h3>43+</h3>
+                    <p>Premium Courses</p>
+                </div>
+                <div class="stat-item">
+                    <h3>1000+</h3>
+                    <p>Hours of Content</p>
+                </div>
+                <div class="stat-item">
+                    <h3>85%</h3>
+                    <p>Discount Today</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Support</p>
+                </div>
+            </div>
+
+            <!-- PRICING SECTION -->
+            <div id="pricing" class="pricing-section">
+                <h2>🎯 Limited Time Offer</h2>
+                <div class="price-box">
+                    <div class="original-price">Original Price</div>
+                    <div style="font-size: 1.8rem; color: #999; margin-bottom: 1rem;">
+                        <span class="currency">₨</span>10,000
+                    </div>
+                    <div class="sale-price">
+                        <span class="currency">₨</span>1,500
+                    </div>
+                    <div class="discount-badge">SAVE ₨8,500 (85% OFF) 🔥</div>
+                    <div class="whatsapp-section">
+                        <h3>Ready to Start?</h3>
+                        <a href="https://wa.me/923488268597?text=Hi%20I%20want%20to%20buy%20YouTube%20Automation%20Course%20for%20Rs%201500" class="whatsapp-btn">
+                            💬 Buy on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FEATURES -->
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🎬</div>
+                    <h3>Complete Video Training</h3>
+                    <p>Step-by-step video tutorials from beginner to advanced level</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Integration</h3>
+                    <p>Learn to use AI tools for faster content creation & automation</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Monetization Strategies</h3>
+                    <p>Proven methods to earn money from day 1</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Growth Hacks</h3>
+                    <p>Advanced techniques to scale your channel fast</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Thumbnail & Design</h3>
+                    <p>Master CTR-optimized thumbnails that get clicks</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Lifetime Access</h3>
+                    <p>Access all materials forever. Get future updates for free</p>
+                </div>
+            </div>
+
+            <!-- BENEFITS -->
+            <div class="certification" style="max-width: 800px; margin: 3rem auto;">
+                <h3>✨ What You'll Learn</h3>
+                <ul class="benefits-list">
+                    <li>Complete YouTube Automation from scratch</li>
+                    <li>Build faceless channels (no showing your face)</li>
+                    <li>AI-powered content creation</li>
+                    <li>YouTube SEO & Algorithm mastery</li>
+                    <li>Monetization & passive income</li>
+                    <li>Thumbnail design that converts</li>
+                    <li>Shorts & Long-form video strategies</li>
+                    <li>Content calendar & scheduling</li>
+                    <li>Analytics & optimization</li>
+                    <li>And much more...</li>
+                </ul>
+            </div>
+
+            <!-- FAQ -->
+            <div class="faq-section">
+                <h2>❓ Frequently Asked Questions</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do I need any prior experience?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        No! This course is designed for complete beginners. We cover everything from scratch, including basic concepts to advanced automation techniques.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Will I get lifetime access?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! Once you buy the course, you get lifetime access to all materials. Plus, any future updates and new courses added will be free for you.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What if I don't see results?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        We guarantee results if you follow the strategies taught in the course. We provide 24/7 support to help you every step of the way.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I get the course after payment?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        After payment via WhatsApp, we'll send you a Google Drive link with all course materials, videos, templates, and resources within 24 hours.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I share this with friends?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Each purchase is for individual use. Please ask about our team/family packages for group purchases at special rates.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long are the courses?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        We have 1000+ hours of premium content from 43+ different courses covering all aspects of YouTube automation. You can learn at your own pace.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ COURSES TAB ============ -->
+        <section id="courses" class="section">
+            <div class="courses-container">
+                <h2>📚 All 43 YouTube Automation Courses</h2>
+                <p style="text-align: center; color: #666; margin-bottom: 2rem; font-size: 1.1rem;">Complete library of premium YouTube automation courses included with your purchase</p>
+                
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">1</div>
+                            <h3>YouTube Automation Course By Huzaifa</h3>
+                            <p>Complete automation guide</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">2</div>
+                            <h3>YouTube 18 Days Formula By Junaid YT</h3>
+                            <p>Rapid growth strategy</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">3</div>
+                            <h3>Safeer Shah Youtube Automation Course</h3>
+                            <p>Professional automation</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">4</div>
+                            <h3>YouTube Automation Course By Ammar Nisar</h3>
+                            <p>Monetization strategies</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">5</div>
+                            <h3>YouTube Automation Full Course By Awais ecom</h3>
+                            <p>Complete system</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">6</div>
+                            <h3>YouTube Automation Course By Sajjad Hussain SEBT</h3>
+                            <p>Advanced techniques</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">7</div>
+                            <h3>Youtube Automation By Saad Rashid Full Course</h3>
+                            <p>Complete guide</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">8</div>
+                            <h3>Youtube Pro Academy</h3>
+                            <p>Professional training</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">9</div>
+                            <h3>Youtube Professional Course By Al-Suffa Online</h3>
+                            <p>Professional certification</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">10</div>
+                            <h3>Youtube Thumbnail By Niraj Kumar Singh</h3>
+                            <p>CTR optimization</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">11</div>
+                            <h3>Fahim Jameel Youtube Thumbnail Mastery Course</h3>
+                            <p>Professional thumbnails</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">12</div>
+                            <h3>Abhishek Thumbnail Pro Course</h3>
+                            <p>Advanced design</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">13</div>
+                            <h3>Mark Hess - AI Video Thumbnail Secret Code</h3>
+                            <p>AI-powered design</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">14</div>
+                            <h3>The 2026 Thumbnail Design Masterclass</h3>
+                            <p>Latest techniques</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">15</div>
+                            <h3>Deepak Daiya Thumbnail Design</h3>
+                            <p>Professional design</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">16</div>
+                            <h3>Thumbnail Pro Course</h3>
+                            <p>Complete mastery</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">17</div>
+                            <h3>YouTube MagnatesMedia</h3>
+                            <p>Business blueprint</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">18</div>
+                            <h3>10 Trending ideas for YT faceless Channel</h3>
+                            <p>Viral content ideas</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">19</div>
+                            <h3>Faceless YouTube Channel Automate & Monetize Fast</h3>
+                            <p>By Firoz Ahmad</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">20</div>
+                            <h3>Faceless YouTube Automation Channels Made Effortless</h3>
+                            <p>AI-powered system</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">21</div>
+                            <h3>Creator Secrets Faceless Ai Niche Channels</h3>
+                            <p>Niche automation</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">22</div>
+                            <h3>Faceless YouTube Profits Course - Danny Why</h3>
+                            <p>Profit strategies</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">23</div>
+                            <h3>YouTube For Business - Stephanie Kase</h3>
+                            <p>Business growth</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">24</div>
+                            <h3>Iman Gadzhi - 8-Figure Personal Brand Challenge</h3>
+                            <p>Brand building</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">25</div>
+                            <h3>Youtube SEO Mastery for powerful YouTube growth</h3>
+                            <p>SEO optimization</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">26</div>
+                            <h3>YouTube Creator Course By Mr How</h3>
+                            <p>Creator training</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">27</div>
+                            <h3>Youtube Shorts Mastery Course By Kashif Majeed</h3>
+                            <p>Shorts strategy</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">28</div>
+                            <h3>YouTube Shorts Mastery</h3>
+                            <p>Complete Shorts guide</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">29</div>
+                            <h3>YT Shorts Automation</h3>
+                            <p>Automated Shorts</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">30</div>
+                            <h3>Magnates Media – YouTube Business Blueprint</h3>
+                            <p>Business system</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">31</div>
+                            <h3>Jeremy B - Youtube Growth & Automation Bundle</h3>
+                            <p>Growth strategies</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">32</div>
+                            <h3>Nexlev - Youtube Automation</h3>
+                            <p>Advanced automation</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">33</div>
+                            <h3>Kashif Majeed YouTube Long Videos Mastery</h3>
+                            <p>Long-form content</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">34</div>
+                            <h3>Kashif Majeed YouTube Shorts Mastery</h3>
+                            <p>Shorts optimization</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">35</div>
+                            <h3>Kashif Majeed Grow Youtube Channel Course</h3>
+                            <p>Growth system</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">36</div>
+                            <h3>Kashif Majeed YouTube Seo Masterclass</h3>
+                            <p>Advanced SEO</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">37</div>
+                            <h3>The YouTube Scriptwriter's Playbook V2</h3>
+                            <p>By George Blackman</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">38</div>
+                            <h3>Ultimate YouTube Blueprint Proven Tactics</h3>
+                            <p>Proven methods</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">39</div>
+                            <h3>YOUTUBE AUTOMATION</h3>
+                            <p>Complete system</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">40</div>
+                            <h3>60 Day Youtube Monetization Blueprint</h3>
+                            <p>Fast monetization</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">41</div>
+                            <h3>YouTube Automation Tutorial YouTube Automation Tutorial & Master Class 2024-25 Master Class 2026</h3>
+                            <p>Latest techniques</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">42</div>
+                            <h3>Dhruv Rathee YouTube Blueprint 2026</h3>
+                            <p>Industry expert</p>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card-content">
+                            <div class="course-number">43</div>
+                            <h3>Mastering YouTube Content Creation By Prof. Nasir</h3>
+                            <p>Content mastery</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="whatsapp-section" style="margin-top: 3rem;">
+                    <h3>Ready to Access All 43 Courses?</h3>
+                    <a href="https://wa.me/923488268597?text=Hi%20I%20want%20to%20buy%20YouTube%20Automation%20Course%20-%20All%2043%20Courses%20for%20Rs%201500" class="whatsapp-btn">
+                        💬 Get All Courses on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ OFFER TAB ============ -->
+        <section id="offer" class="section">
+            <div style="max-width: 1000px; margin: 0 auto; padding: 40px;">
+                <div class="pricing-section">
+                    <h2>🎁 LIMITED TIME SPECIAL OFFER</h2>
+                    
+                    <div style="margin: 3rem 0;">
+                        <div class="price-box" style="min-width: 400px;">
+                            <div style="color: #666; margin-bottom: 1rem;">
+                                <span style="font-size: 1.5rem;">Normal Price</span>
+                            </div>
+                            <div style="font-size: 3rem; color: #999; text-decoration: line-through; margin-bottom: 2rem;">
+                                <span class="currency">₨</span>10,000
+                            </div>
+                            
+                            <div style="padding: 2rem; background: linear-gradient(135deg, var(--primary), #ff6666); border-radius: 15px; color: white; margin: 2rem 0;">
+                                <div style="font-size: 0.9rem; margin-bottom: 0.5rem;">TODAY'S PRICE</div>
+                                <div class="sale-price" style="color: white; margin: 1rem 0;">
+                                    <span class="currency">₨</span>1,500
+                                </div>
+                                <div style="font-size: 1rem;">You Save ₨8,500 💰</div>
+                            </div>
+
+                            <div style="background: rgba(255, 0, 0, 0.1); padding: 1.5rem; border-radius: 10px; margin: 1.5rem 0; border-left: 4px solid var(--primary);">
+                                <h4 style="color: var(--primary); margin-bottom: 0.8rem;">⏰ OFFER DETAILS</h4>
+                                <p style="color: #666; margin-bottom: 0.5rem;">✓ Valid for: Today Only</p>
+                                <p style="color: #666; margin-bottom: 0.5rem;">✓ Discount: 85% OFF (₨8,500 savings)</p>
+                                <p style="color: #666; margin-bottom: 0.5rem;">✓ Includes: All 43 YouTube Automation Courses</p>
+                                <p style="color: #666;">✓ Lifetime: Access forever</p>
+                            </div>
+
+                            <a href="https://wa.me/923488268597?text=Hi%20I%20want%20to%20buy%20YouTube%20Automation%20Course%20at%20LIMITED%20OFFER%20PRICE%20Rs%201500.%20Please%20send%20payment%20details." class="whatsapp-btn" style="width: 100%; justify-content: center; margin: 1.5rem 0; font-size: 1.15rem;">
+                                💬 Claim This Offer NOW
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="certification">
+                        <h3 style="color: var(--primary); font-size: 1.5rem;">📦 WHAT YOU GET</h3>
+                        <ul class="benefits-list" style="text-align: left;">
+                            <li>✅ 43 Premium YouTube Automation Courses</li>
+                            <li>✅ 1000+ Hours of Video Content</li>
+                            <li>✅ Complete Beginner to Advanced Training</li>
+                            <li>✅ AI & Automation Tools Mastery</li>
+                            <li>✅ Thumbnail Design Courses (12 courses)</li>
+                            <li>✅ Faceless Channel Automation</li>
+                            <li>✅ YouTube Shorts Mastery</li>
+                            <li>✅ SEO & Algorithm Strategies</li>
+                            <li>✅ Monetization & Income Strategies</li>
+                            <li>✅ Templates & Resources Pack</li>
+                            <li>✅ Lifetime Access</li>
+                            <li>✅ Free Future Updates</li>
+                            <li>✅ 24/7 Customer Support</li>
+                        </ul>
+                    </div>
+
+                    <div style="background: linear-gradient(135deg, #fff5cc, #fffacc); border: 3px solid var(--accent); padding: 2rem; border-radius: 15px; margin: 2rem 0; text-align: center;">
+                        <h3 style="color: #333; margin-bottom: 1rem; font-size: 1.3rem;">⚠️ OFFER EXPIRES SOON</h3>
+                        <p style="color: #666; font-size: 1.05rem;">This special price is only available for <strong>LIMITED TIME</strong>. Price will increase after this offer ends.</p>
+                        <p style="color: var(--primary); font-weight: 700; font-size: 1.15rem; margin-top: 1rem;">Don't miss out! Order now before it's too late.</p>
+                    </div>
+
+                    <div style="text-align: center;">
+                        <a href="https://wa.me/923488268597?text=Hi%20I%20want%20to%20buy%20YouTube%20Automation%20Course%20at%20LIMITED%20OFFER%20PRICE%20Rs%201500.%20Please%20provide%20payment%20details%20and%20access%20link." class="btn btn-primary" style="font-size: 1.2rem; padding: 1.2rem 3rem;">
+                            🚀 SECURE MY SPOT NOW - Rs 1,500
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 YouTube Automation Pro. All Rights Reserved.</p>
+        <p>WhatsApp: +92 348 8268597 | Email: support@youtubeautomation.pk</p>
+        <p>⚡ Master YouTube Automation Today!</p>
+    </footer>
+
+    <script>
+        // Tab switching
+        function showTab(tabName) {
+            const sections = document.querySelectorAll('.section');
+            const buttons = document.querySelectorAll('.tab-btn');
+            
+            sections.forEach(section => section.classList.remove('active'));
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+            
+            window.scrollTo(0, 0);
+        }
+
+        // Smooth scroll
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            element.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+
+        // Add scroll animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeIn 0.6s ease forwards';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .course-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
